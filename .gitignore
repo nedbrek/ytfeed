@@ -3,6 +3,11 @@ out/
 !**/src/main/**/out/
 !**/src/test/**/out/
 .kotlin
+.idea/caches/
+.idea/libraries/Dart_SDK.xml
+
+### Dart ###
+.dart_tool/
 
 ### Eclipse ###
 .apt_generated
