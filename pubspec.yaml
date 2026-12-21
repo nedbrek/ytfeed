@@ -1,0 +1,9 @@
+name: ytfeed
+description: YouTube RSS feed fetcher.
+version: 1.0.0
+
+environment:
+  sdk: ^3.0.0
+dependencies:
+  http: ^1.7.0
+  xml: ^7.2.0
