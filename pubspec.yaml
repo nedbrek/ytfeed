@@ -1,9 +1,22 @@
 name: ytfeed
-description: YouTube RSS feed fetcher.
-version: 1.0.0
+description: YouTube RSS feed reader.
+publish_to: 'none'
+version: 1.0.0+1
 
 environment:
-  sdk: ^3.0.0
+  sdk: ^3.11.0
+
 dependencies:
+  flutter:
+    sdk: flutter
   http: ^1.7.0
+  material_ui: ^1.14.0
   xml: ^7.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
